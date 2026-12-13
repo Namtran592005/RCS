@@ -95,3 +95,9 @@ Low-RCS physics is public knowledge in electromagnetics and radar engineering;
 there are no "secrets" here. This sandbox is for trying things yourself and
 understanding the trade-offs between frequency band, incidence angle, thickness,
 mass and performance.
+
+## License
+
+Copyright (c) 2026 Namtran592005.
+
+GNU General Public License v3.0 - see [LICENSE](LICENSE).

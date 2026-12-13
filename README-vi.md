@@ -93,3 +93,9 @@ Chạy test:
 Vật lý giảm RCS là kiến thức công khai trong điện từ học và kỹ thuật radar; không
 có "bí mật" nào ở đây. Sandbox này để bạn tự thử và hiểu trade-off giữa dải tần,
 góc tới, độ dày, khối lượng và hiệu năng.
+
+## Giấy phép
+
+Copyright (c) 2026 Namtran592005.
+
+GNU General Public License v3.0 - xem [LICENSE](LICENSE).
