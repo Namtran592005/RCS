@@ -1,0 +1,8 @@
+.venv/
+.cad-venv/
+tmp/
+__pycache__/
+*.pyc
+.pytest_cache/
+/output/
+text-to-cad/

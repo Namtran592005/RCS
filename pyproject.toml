@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "radarlab"
+version = "0.1.0"
+description = "A small radar / RF simulation sandbox: materials, atmosphere, absorbers, RCS and 2-D FDTD"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26", "scipy>=1.11", "matplotlib>=3.8"]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[tool.setuptools.packages.find]
+include = ["radarlab*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
